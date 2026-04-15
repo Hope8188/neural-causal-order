@@ -1,0 +1,19 @@
+{
+  "dataset": "PhysioNet BCI Competition IV 2a",
+  "n_trials": 10,
+  "causal_entropy": {
+    "direction_accuracy": 0.7,
+    "mean_lag_error": 41.1,
+    "mean_ce_value": 0.20541209581376751
+  },
+  "transfer_entropy": {
+    "mean_asymmetry": 0.08210634302178949,
+    "positive_rate": 1.0
+  },
+  "comparison": {
+    "ce_provides_lag": true,
+    "te_provides_lag": false,
+    "ce_requires_event_detection": true,
+    "te_requires_event_detection": false
+  }
+}

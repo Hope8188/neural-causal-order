@@ -1,0 +1,32 @@
+{
+  "subjects": [
+    "A01T",
+    "A02T",
+    "A03T",
+    "A04T"
+  ],
+  "mean_accuracy": 0.27621141975308644,
+  "std_accuracy": 0.08622694920866157,
+  "by_subject": {
+    "A01T": {
+      "n_trials": 268,
+      "n_classes": 4,
+      "accuracy": 0.345679012345679
+    },
+    "A02T": {
+      "n_trials": 264,
+      "n_classes": 4,
+      "accuracy": 0.25
+    },
+    "A03T": {
+      "n_trials": 264,
+      "n_classes": 4,
+      "accuracy": 0.3625
+    },
+    "A04T": {
+      "n_trials": 248,
+      "n_classes": 4,
+      "accuracy": 0.14666666666666667
+    }
+  }
+}

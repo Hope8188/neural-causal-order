@@ -1,0 +1,55 @@
+{
+  "dataset": "PhysioNet BCI Competition IV 2a",
+  "n_trials": 268,
+  "n_classes": 4,
+  "classes": [
+    "right",
+    "tongue",
+    "left",
+    "foot"
+  ],
+  "features": [
+    "te_backward",
+    "te_asymmetry",
+    "ce_value",
+    "bandpower_ratio_mu_beta",
+    "phase_locking_value",
+    "sample_entropy"
+  ],
+  "classifier": "Ensemble (RF + SVM + LR)",
+  "accuracy": 0.345679012345679,
+  "confusion_matrix": [
+    [
+      4,
+      4,
+      4,
+      8
+    ],
+    [
+      4,
+      7,
+      3,
+      6
+    ],
+    [
+      1,
+      8,
+      8,
+      4
+    ],
+    [
+      2,
+      5,
+      4,
+      9
+    ]
+  ],
+  "feature_importance": {
+    "te_backward": 0.17077628644150208,
+    "te_asymmetry": 0.18045703636242616,
+    "ce_value": 0.16755900236602514,
+    "bandpower_ratio_mu_beta": 0.18411313566343818,
+    "phase_locking_value": 0.1510958873750211,
+    "sample_entropy": 0.14599865179158728
+  }
+}
